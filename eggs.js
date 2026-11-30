@@ -44,7 +44,7 @@ window.NAKATOMI = {
     { name: "Farkus, S.", keys: ["scott farkus", "scut farkus"], dept: "Playground Relations", floor: "B2", note: "Yellow eyes. Proceed with caution." },
     { name: "Nutcracker Security Detail", dept: "Soldier Division", floor: "B2" },
     { name: "Precision Snow Removal", dept: "Rooftop Services", floor: "R" },
-    { name: "Seasonal Staffing", dept: "Elf Relations", floor: 12 },
+    { name: "Seasonal Staffing", dept: "Elf Relations", floor: 12, note: "Currently on strike" },
     { name: "The Candy Man Can, Inc.", dept: "Confections & Imagination", floor: 7 },
     { name: "Hot Chocolate Service", dept: "Express Beverage Cart", floor: 1, note: "Departs 11:55 PM" },
     { name: "Drosselmeyer Clock & Toy Repair", dept: "Clocks & Toys", floor: 21 },
@@ -57,7 +57,7 @@ window.NAKATOMI = {
     { hidden: true, keys: ["hermey"], name: "Hermey", dept: "Dental Services", floor: 19, note: "Now accepting abominable patients" },
     { hidden: true, keys: ["bumble"], name: "Bumble", dept: "Former Lobby Visitor", floor: 1, note: "Teeth removed. Harmless. Now places the star on the lobby tree." },
     { hidden: true, keys: ["rudolph"], name: "Rudolph", dept: "Lead Navigator, Night Operations", floor: "R", note: "Employee of the year, every year since 1964" },
-    { hidden: true, keys: ["yukon", "cornelius", "yukoncornelius"], name: "Cornelius, Y.", dept: "Chief Prospector", floor: "B3", note: "Please do not lick the equipment" },
+    { hidden: true, keys: ["yukon", "cornelius", "yukoncornelius"], name: "Cornelius, Y.", dept: "Chief Prospector", floor: "MEZZ", note: "Please do not lick the equipment" },
     { hidden: true, keys: ["casey"], name: "Casey", dept: "Penn Medicine", floor: 17 },
     { hidden: true, keys: ["jules"], name: "Jules", dept: "NeeDoh Factory", floor: 22 },
     // A "reply" entry answers instead of listing; "suggest" offers a tap-to-search
@@ -70,7 +70,7 @@ window.NAKATOMI = {
   ],
 
   careers: [
-    { title: "Squire", where: "Office of Lord Tannenbaum & Lady Holly", text: "Opens every event with a formal welcome. Powdered wig provided. Must be able to project to the back row." },
+    { title: "Squire", where: "Office of Lord Tannenbaum & Lady Holly", text: "Opens every event with a formal welcome. Powdered wig provided. Must be able to project to the back row and lead a proper Huzzah." },
     { title: "Associate Dentist", where: "Floor 19", text: "Not everyone is cut out for toy-making. If you have other ambitions, we want to hear from you." },
     { title: "Pastry Chef", where: "Sugar Plum Bakery", text: "Early mornings, big parties, and the occasional nutcracker emergency. Please note: nothing we bake is gluten-free, and nothing ever will be." },
     { title: "Train Conductor", where: "Express Platform · Level P1", text: "Must be comfortable punching tickets. Hot chocolate service included." },
