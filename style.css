@@ -60,13 +60,13 @@ nav a:hover { color: var(--gold-lt); }
 }
 
 /* Welcome banner */
-.welcome { background: var(--navy-2); color: #fff; text-align: center; border-bottom: 3px solid var(--gold); display: grid; }
-.welcome-art { width: 100%; height: 300px; object-fit: cover; display: block; background: var(--navy); }
+.welcome { background: var(--navy-2); color: #fff; text-align: center; border-bottom: 3px solid var(--gold); }
+/* Night sky runs edge to edge; the tower stays ad-sized and centered */
+.welcome-sky { background: linear-gradient(180deg, #070b18 0%, #16213d 62%, #3d2b4b 100%); }
+.welcome-art { width: 100%; max-width: 480px; height: 300px; margin: 0 auto; object-fit: cover; display: block; }
 .welcome-copy { padding: 30px 20px 40px; border-top: 3px solid var(--gold); }
-@media (min-width: 900px) {
-  .welcome { grid-template-columns: 1fr 1fr; min-height: 520px; }
-  .welcome-art { height: 100%; }
-  .welcome-copy { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; text-align: left; padding: 48px 56px; border-top: 0; border-left: 3px solid var(--gold); }
+@media (min-width: 700px) {
+  .welcome-art { height: 420px; }
 }
 .welcome .kicker { color: var(--gold-lt); }
 .welcome h1 { font-size: clamp(36px, 9vw, 60px); font-style: italic; margin: 6px 0 24px; }
