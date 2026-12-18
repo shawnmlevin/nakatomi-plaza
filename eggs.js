@@ -58,7 +58,7 @@ window.NAKATOMI = {
     { hidden: true, keys: ["bumble"], name: "Bumble", dept: "Former Lobby Visitor", floor: 1, note: "Teeth removed. Harmless. Now places the star on the lobby tree." },
     { hidden: true, keys: ["rudolph"], name: "Rudolph", dept: "Lead Navigator, Night Operations", floor: "R", note: "Employee of the year, every year since 1964" },
     { hidden: true, keys: ["yukon", "cornelius", "yukoncornelius"], name: "Cornelius, Y.", dept: "Chief Prospector", floor: "MEZZ", note: "Please do not lick the equipment" },
-    { hidden: true, keys: ["casey"], name: "Casey", dept: "Penn Medicine", floor: 17 },
+    { hidden: true, keys: ["casey"], name: "Casey", dept: "Penn Medicine", floor: 19 },
     { hidden: true, keys: ["jules"], name: "Jules", dept: "NeeDoh Factory", floor: 22 },
     // A "reply" entry answers instead of listing; "suggest" offers a tap-to-search
     { hidden: true, keys: ["juliet"], reply: "Nope.", suggest: "Jules" },
